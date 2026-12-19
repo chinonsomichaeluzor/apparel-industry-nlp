@@ -1,0 +1,21 @@
+# Course inputs and local analysis results
+data/private/
+*.csv
+*.parquet
+*.xlsx
+build/
+# Editor and Python artifacts
+.idea/
+.vscode/
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+# Keep downloaded archives and trained models private
+*.zip
+*.zip.*
+*.private
+*.model
+*.npy
